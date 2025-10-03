@@ -1,0 +1,6 @@
+'use strict';
+//Упражнение - Функция случайного числа
+function random(min, max) {
+	return Math.floor((Math.random() * (max - min + 1)) + min);
+}
+console.log(random(10, 20));
